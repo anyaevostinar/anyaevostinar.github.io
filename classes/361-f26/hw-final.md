@@ -10,7 +10,7 @@ Because there is not a further opportunity to revise, there are intermediate dra
 
 ## Collaboration policy
 
-For this assignment, you will be assigned to work with 1-2 students from the ODEs class. You should discuss your implementation in depth with your partner(s). Further, you may discuss the project at a high level with other students in our class, however you must type up all of the code yourself.  (It is therefore unexpected for two code submissions to be completely identical.)  You can discuss the assignment with Anya, our course staff, or any lab assistants.  
+For this assignment, you will be assigned to work with 1-2 students from the ODEs class and 0-1 students from 361. You should discuss your implementation in depth with your partners. Further, you may discuss the project at a high level with other students in our class, however you and your partner must type up all of the code yourselves.  You can discuss the assignment with Anya, our course staff, or any lab assistants.  
 
 You should list any student or course staff with whom you discussed the assignment and the manner of discussion in your `README.md` file.
 
@@ -61,7 +61,7 @@ For this assignment, you will:
 * implement the biological system modeled
 * compare your system's results to the ODE predictions
 * create and record a group presentation explaining your implementations and comparing your results
-    * Your presentation should be roughly 5 min intro to paper, 5 min ODE methods and highlights, 5 min ABM methods and highlights, 5 min synthesis and conclusion
+    * Your presentation should be roughly 5 min intro to paper, 5 min ODE methods and highlights, 5 min ABM methods and highlights, 5 min synthesis and conclusion; however, you should follow the rubric below for specifics on how you will be evaluated.
 
 ## Intermediate Feedback
 You should submit a nearly-complete version of your code and README by Monday, Nov 16th at 10pm. I will then give you feedback on those components so that you are prepared to create the presentation and do any final updates.
