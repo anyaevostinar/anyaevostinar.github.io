@@ -103,6 +103,7 @@ The Core requirements for this project are:
 * Report in the README the exact paper that your group is replicating (include a link)
 * Report in the README what the key interactions of the ODE were and how you implemented them in the `Core` section
 * Submit a group presentation that meets all the core competencies listed in the table above.
+    * Addendum: meets at least 4 of the core competencies listed in the table above
     
 ### Advanced Requirements
 The Advanced requirements for this project are:
