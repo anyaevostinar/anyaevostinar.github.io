@@ -6,13 +6,23 @@ permalink: /Classes/
 
 ## Current Classes
 
-CS 201: Data Structures ([Syllabus](/classes/201-s26/syllabus), [Schedule](/classes/201-s26/schedule))
+CS 111: Intro to CS ([Syllabus](/classes/111-w27/syllabus), [Schedule](/classes/111-w27/schedule))
+
+CS 257: Software Design ([Syllabus](/classes/257-w27/syllabus), [Schedule](/classes/257-w27/schedule))
 
 ## Future Classes
 
 Subject to change!
 
 ## Previous Classes
+
+### Fall 2026
+
+CS 361: Artificial Life and Digital Evolution ([Syllabus](/classes/361-f26/syllabus), [Schedule](/classes/361-f26/schedule))
+
+### Spring 2026
+
+CS 201: Data Structures ([Syllabus](/classes/201-s26/syllabus), [Schedule](/classes/201-s26/schedule))
 
 ### Winter 2026
 
