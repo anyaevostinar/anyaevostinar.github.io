@@ -4,7 +4,6 @@ title: CS111 Introduction to Computer Science W27 Syllabus
 permalink: /classes/111-w27/syllabus
 ---
 
-DRAFT
 [Schedule](schedule)
 
 ## Table of Contents
