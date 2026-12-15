@@ -72,15 +72,9 @@ Here are some random facts about me.
 
 **Birthday:** Feb. 22nd
 
-**Mission:** Bring science to a wider audience by making it accessible to the general public and increasing STEM diversity of all under-represented groups.
-
 **Hobbies:** reading sci-fi and fantasy books, knitting, games, baking, gardening
 
 **Significant Other:** Joe Vostinar
-
-**Pets:** Cache the wonder dog!
-
-**Plants:** A lot, some include: orchids, african violets, begonia, spider plant, purple velvet plant, purple heart plant, lots of annual flowers and vegetables, peace lily, ferns, more that I have forgotten about
 
 **Favorite color:** purple, silver, black
 
