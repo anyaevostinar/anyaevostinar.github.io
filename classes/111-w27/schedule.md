@@ -4,7 +4,6 @@ title: CS111 Introduction to Computer Science W27 Schedule
 permalink: /classes/111-w27/schedule
 ---
 
-DRAFT
 [Syllabus](syllabus)
 
 This is a rough schedule of topics for each day and the release and due dates for each homework assignment.  
@@ -30,9 +29,9 @@ Preparation should be completed **before** the class day that they are listed. C
 | **Week 4** | **Advanced Blocks** | | |
 | 1/25| [Files Prep](files-prep) | [Slides], [Working with Files](files)	| |
 | 1/27 | [Mutating Lists Prep](mutating-lists-prep); [HW3](hw3)	| [Slides], [Mutating Lists](lab-mutating-lists) | [HW4: Parsing Data](hw4) |
-| 1/29 |	[Study](exam2)  	|  [Slides], [Exam 2](exam2) 	|   |
+| 1/29 |	[Dictionaries Prep](dictionaries-prep)  	|  [Slides],  [Dictionary Lab](dictionaries-lab)	|   |
 | **Week 5** | **Functions** |  | |
-| 2/1 | [Dictionaries Prep](dictionaries-prep) | [Slides], [Dictionary Lab](dictionaries-lab)	 | |
+| 2/1 |[Study](exam2)  | [Slides], [Exam 2](exam2)	 | |
 | 2/3| [Debugging Prep](debugging-prep), [HW4](hw4) |  [Slides], [Debugging and Plotting](lab-debugging) | [HW5: Scrabble](hw5) |
 | 2/5	| [Web Pages Prep](webpages-prep) |	[Slides], [Making a Website with Flask](flask-lab)	| |
 | **Week 6** | **Objects and Classes** |  | |

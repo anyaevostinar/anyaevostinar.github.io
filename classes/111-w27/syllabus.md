@@ -103,7 +103,7 @@ Towards that end, your performance in this class will be evaluated in the follow
 
 * **Engagement credits** There is a great benefit to you to fully and authentically engage with the course content in and out of class time. To encourage this engagement while providing some flexibility, the course has an "engagement credit" system. You will need a specific number of engagement credits to earn a specific grade (shown in the list below). You can earn these credits in many ways, but the main way is through completing the preparatory work and attending (and engaging with class). You may earn 1 credit for completely preparatory work satisfactorily and 1 credit for attending and engaging effectively in class. There may be additional ways to earn engagement credits during the term as well.
 
-* **Homework deliverables** There will be weekly(ish) homework assignments during the term, some of which you'll complete individually and some with a partner. The homework deliverables allow you to practice some of the key learning objectives in this course -- particularly those focused on writing and organizing larger programs. These contribute to your final grade according to the *specifications grading* scale outlined below. You will have the opportunity to revise these *individually* (regardless of whether they were originally individual or paired assignments), as detailed below.
+* **Homework deliverables** There will be weekly(ish) homework assignments during the term. The homework deliverables allow you to practice some of the key learning objectives in this course -- particularly those focused on writing and organizing larger programs. These contribute to your final grade according to the *specifications grading* scale outlined below. You will have the opportunity to revise these *individually*, as detailed below.
 
 * **In-class exams** Some of the learning objectives for the course can't be measured through programming assignments. Instead, your mastery of these objectives will be assessed via in-class exams (dates specified on the schedule). There is a [specific list of learning objectives](exams-overview) that you should demonstrate your understanding of on these exams, and all objectives will appear on at least two exams, though often more. This means that you have multiple chances to demonstrate your understanding, and where you are with each objective at the end of the term is what will matter for your grade. I realize this is different than how you are probably used to having exams, so we'll discuss this more in class and throughout the term. There are also more details below.
 
@@ -126,31 +126,29 @@ Learning objectives (exams) and requirements (programming homework) will be in o
 ### How this translates to course grades
 
 Your final course grade will be based on how many advanced and core requirements/objectives you have satisfied (from the exam learning objectives and the homework requirements) as well as how many engagement credits you earned. 
-The table below shows the **minimum** requirement for each letter grade for each category. To calculate your grade, I will find the highest letter grade for which you have met **all** requirements. For example, if you satisfied 18 advanced objectives, 20 core objectives and had 55 engagement credits, you would receive a B+ due to the missing core objective. 
-Note that a "-" is due to not having all the required engagement credits and a "+" is due to having more advanced requirements satisfied.
+The table below shows the **minimum** requirement for each letter grade for each category. To calculate your grade, I will find the highest letter grade for which you have met **all** requirements. For example, if you satisfied 17 advanced objectives, 20 core objectives and had 55 engagement credits, you would receive a B+ due to the missing core objective. 
 
 | Grade | Advanced Satisfied | Core Satisfied | Engagement Credits |
 |-------|----------|-------------|------------|
-| Total| 11 (Exam) + 7 (HW) = 18 | 14 (Exam) + 7 (HW) = 21 | >54 |
+| Total| 10 (Exam) + 7 (HW) = 17 | 14 (Exam) + 7 (HW) = 21 | >54 |
 | A | 17 | 21 | 50 |
-| A- | 17 | 21 | <50 |
+| A- | 16 | 21 | <50 |
 | B+ | 13 | 20 | 45 |
 | B | 10  |  20 | 45|
-| B- | 10 |  20 |  <45 |
-| C+ |  5  |  19 |   40|
-|C | 0   |   19 |   40|
-| C- | 0 |  19 | <40 |
+| B- | 10 |  19 |  <45 |
+| C+ |  5  |  18 |   40|
+|C | 0   |   18 |   40|
+| C- | 0 |  17 | <40 |
 | D+ | 1 | 15| 35 |
 | D | 0 | 15 | 35 |
-| D- | 0| 15 |  <35 |
+| D- | 0| 10 |  <35 |
 | F | 0 | 0 | 0|
 
 
 ### Homework revisions
 
 An important aspect of specifications grading is revision. **You may revise any homework deliverable up until the last day of classes.** Learning is not a linear process, and it involves making mistakes and learning from them. You may *individually* revise and resubmit a deliverable at least once, within a week after its assessment has been released. I will keep the higher of the {original, revised} levels (though if you end up with a revised submission at a lower level than the original, we should meet to discuss it).
-You may *individually* [further revise](revision-process) that deliverable before the end of the term and request additional feedback via a form (linked [here](revision-process) as well as on the right sidebar of Moodle), however I make no guarantee of how quickly the resubmission will be assessed; it might not happen until the end of the term.
-Even if an assignment was initially a paired assignment, all revisions should be completed individually.
+You may *individually* [further revise](revision-process) that deliverable before the end of the term and request additional feedback via a form (linked [here](revision-process) as well as on the right sidebar of Moodle), however I make no guarantee of how quickly the resubmission will be assessed; it might not happen until the end of the term. You may only request one subsequent revision per week unless you discuss an exception with me.
 
 ### Exam retakes and revisions
 
@@ -166,7 +164,7 @@ Sometimes an answer on an exam is close but has a small error that makes it uncl
 ### Late work and extensions
 In this course, we need to balance flexibility for individuals with structure for partners, the class as a whole, and a reasonable workload for the grader and me (your instructor). I also want to help you avoid procrastinating to the point that you can't get everything submitted by the end of the term. 
 
-**All programming deliverables** have a 1-hour grace period after their posted due date and time to account for slight delays in submission while allowing assessment of submissions to start soon after the due date. If you miss that cutoff, you will still be able to submit something during the revision period. I highly recommend you aim to submit something in the original submission window, even if it isn't complete, so that you can benefit from feedback and revision.
+**All homework assignments** have a 1-hour grace period after their posted due date and time to account for slight delays in submission while allowing assessment of submissions to start soon after the due date. If you miss that cutoff, you will still be able to submit something during the revision period. I highly recommend you aim to submit something in the original submission window, even if it isn't complete, so that you can benefit from feedback and revision.
 
 **In-class exams** cannot be made up because missing one exam with not impact your grade. If you fall behind on learning objectives, there is the possibility of demonstrating your understanding outside of class. If you're worried about where you are on the learning objectives, get in touch and we can make a plan. If you know you will miss an exam, you might be able to take it ahead of time, but I don't guarantee it.
 
@@ -271,16 +269,13 @@ Clearly unacceptable:
 Clearly acceptable:
 * Asking gen AI to give you practice exam questions to study
 * Asking gen AI to explain a class concept that you are struggling with (but triple check it is giving accurate information!)
-* I am exploring creating a custom chatbot to provide acceptable help on the homeworks. If I do provide one of these, you can use it in the way that it is intended to be used.
-* Making an image to go along with your submission to something for fun (please cite and include the prompt)
 
 Borderline (i.e. you could easily slip into unacceptable):
-* Asking outside gen AI to help you understand what an assignment is asking
-* Asking outside gen AI to help you understand a bug or error on an assignment
-* Asking outside gen AI a question instead of coming to drop-in hours or posting to CampusWire
-* Leaning on the provided chatbot too heavily for your assignments
+* Asking gen AI to help you understand what an assignment is asking
+* Asking gen AI to help you understand a bug or error on an assignment
+* Asking gen AI a question instead of coming to drop-in hours or posting to CampusWire
 
-If you are in a borderline situation, you could try prefacing your request with something like the following (This is part of what I may do with the custom chatbot to make sure it provides only acceptable help):
+If you are in a borderline situation, you could try prefacing your request with something like the following:
 "I'm working on a programming assignment and need some guidance. I'm not looking for the direct solution, but rather help understanding the concepts involved and strategies for approaching the problem. Could you please provide hints, explanations of relevant topics, or suggest debugging techniques based on my question, without giving away the exact code?"
 
 If I'm being honest, the most depressing thing about genAI to me on a personal level is that students are using it instead of coming to drop-in hours. I really love talking with you in drop-in hours or 1-on-1 meetings and helping students in that setting is my favorite part of this job. Please remember that you wouldn't be bothering me to come by, you would be making my day better. I doubt that the genAI can say the same.
@@ -318,4 +313,4 @@ Interleaving also leads to higher *transfer* abilities, where you are able to ap
 
 
 
-*This syllabus is based heavily on the syllabus from Anna Rafferty.*
+*This syllabus is based on the syllabus from Anna Rafferty.*
