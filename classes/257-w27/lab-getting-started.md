@@ -79,7 +79,7 @@ You know how when you are working on a programming project with a partner and on
     1. Set the expiration date past the end of term
     2. In the "Select the scopes", just check "repo", nothing else needed
     3. Remember to copy and paste it into a note on your local machine!
-4. Fill out [this survey](https://docs.google.com/forms/d/e/1FAIpQLSeT50VfJMYEZLGVm2o3tScHXAz_nv1ZMEiOS74u8uqAppZC6A/viewform?usp=publish-editor) to let me know your GitHub username.
+4. Fill out [this survey](https://docs.google.com/forms/d/e/1FAIpQLSco_PnMTukOBsOhpqUj3kIrWt9sXgwL0cgT1xtzikcnP1jjVg/viewform?usp=dialog) to let me know your GitHub username.
 
 
 
