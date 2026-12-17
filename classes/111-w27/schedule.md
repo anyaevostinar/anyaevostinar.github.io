@@ -15,7 +15,7 @@ Preparation should be completed **before** the class day that they are listed. C
 | Date	| Homework/Reading Due	| In Class |	Homework Out |
 | ------- | --------------- | ------------- | -------------- |
 | **Week 1** | **Algorithmic Thinking** |  | |
-| 1/4 | [Start of Class Prep](intro-prep) | [Slides], [Intro to the class](lab-intro) |  |
+| 1/4 | [Start of Class Prep](intro-prep) | [Slides](https://docs.google.com/presentation/d/1b-MwXW8Gzgi98oZtgWDnPdX_NyOy1faqN9miuLuD-jo/edit?usp=sharing), [Intro to the class](lab-intro) |  |
 | 1/6 | [Intro Python Prep](python-prep) | [Slides],  [Starting with Python](getting-started)  | [HW1: Intro](hw1)	 |
 | 1/8 | [Building Blocks Prep](build-blocks-prep) |  [Slides], [Building Blocks Lab](building-blocks) | | 
 | **Week 2** | **Building Blocks Part 1** |  | |

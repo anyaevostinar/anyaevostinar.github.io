@@ -23,7 +23,7 @@ The slide links are all restricted to Carleton folks, so make sure you're logged
 | Date	| Assignments Due	| In Class |	Assignments Out |
 | ------- | --------------- | ------------- | -------------- |
 | **Week 1** | **Getting Started** |  | |
-| M 1/4 | [Intro to Software Design Prep](intro-prep), [Agile and Effective Teams Prep](agile-prep) | [Slides], Course overview, Development Processes and [start setting up computers](getting-started)  |
+| M 1/4 | [Intro to Software Design Prep](intro-prep)| [Slides](https://docs.google.com/presentation/d/1J_UhkTMUXB72veXb8qyorm7jZOgV0gjdBs06HkLCrQw/edit?usp=sharing), Course overview, Development Processes and [start setting up computers](getting-started)  |
 | W 1/6 | [TDD Prep](tdd-prep) | [Slides],[TDD Lab](tdd-lab)   | ID0: Python |
 | F 1/8 | [Data and Team Prep](data-prep) |[Slides], [Start on Project Proposal](lab-proposal)  | [GD0: Project Proposal](project-proposal) |
 | **Week 2** | **Project Foundations** | | |
