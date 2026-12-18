@@ -28,10 +28,10 @@ The slide links are all restricted to Carleton folks, so make sure you're logged
 | F 1/8 | [Data and Team Prep](data-prep) |[Slides], [Start on Project Proposal](lab-proposal)  | [GD0: Project Proposal](project-proposal) |
 | **Week 2** | **Project Foundations** | | |
 | M 1/11 | [TDD Prep](tdd-prep) | [Slides], [TDD Lab](tdd-lab)  |  | 
-| W 1/13 | [Unix and Vim Prep](unix-prep), [ID0 due](id-0-python) | [Slides],[Unix Scavenger Hunt](unix-scavenger-hunt)  | |
+| W 1/13 | [Unix and Vim Prep](unix-prep), [ID0 due](id-0-python), [GD0 due 10pm](project-proposal) | [Slides],[Unix Scavenger Hunt](unix-scavenger-hunt)  | |
 | F 1/15 | [Intro Databases Prep](intro-database-prep)  | [Slides], [Starting with Databases](database-lab)  |[ID1: Database](project-1-ind) |
 | **Week 3** | **Core Functionality** | | |
-| M 1/18 |[Database Connections and Relations](records-lab),   [GD0 due 10pm](project-proposal) | [Slides],  |   |
+| M 1/18 |[Database Connections and Relations](records-lab)    | [Slides],  |   |
 | W 1/20 | TBD | [Slides], [Team Database Lab](team-database-lab) | [GD1: Database App]()|
 | F 1/22 |[Command Line Prep](cl-prep) , [ID1 due 10pm](project-1-ind) | [Slides], [Start on CLI Design](command-line-design) | |
 | **Week 4** | **Flask Component** | | |

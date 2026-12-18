@@ -11,7 +11,7 @@ The purpose of this project as a whole is to introduce you to the design, testin
 Work with your project group on this deliverable.
 
 ## Due Date
-* Your team contract and proposal are due Monday 1/18 at 10pm on your group git repository.
+* Your team contract and proposal are due Wednesday Jan 13th at 10pm on your group git repository.
 
 ## What to submit
 This deliverable has two components
