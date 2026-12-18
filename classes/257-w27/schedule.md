@@ -24,10 +24,10 @@ The slide links are all restricted to Carleton folks, so make sure you're logged
 | ------- | --------------- | ------------- | -------------- |
 | **Week 1** | **Getting Started** |  | |
 | M 1/4 | [Intro to Software Design Prep](intro-prep)| [Slides](https://docs.google.com/presentation/d/1J_UhkTMUXB72veXb8qyorm7jZOgV0gjdBs06HkLCrQw/edit?usp=sharing), Course overview, Development Processes and [start setting up computers](getting-started)  |
-| W 1/6 | [TDD Prep](tdd-prep) | [Slides],[TDD Lab](tdd-lab)   | [ID0: Python](id-0-python) |
+| W 1/6 | [Git Prep](git-prep) | [Slides], [Git Practice Lab](lab-git) | [ID0: Python](id-0-python) |
 | F 1/8 | [Data and Team Prep](data-prep) |[Slides], [Start on Project Proposal](lab-proposal)  | [GD0: Project Proposal](project-proposal) |
 | **Week 2** | **Project Foundations** | | |
-| M 1/11 | [Git Prep](git-prep) | [Slides], [Git Practice Lab](lab-git) |  | 
+| M 1/11 | [TDD Prep](tdd-prep) | [Slides], [TDD Lab](tdd-lab)  |  | 
 | W 1/13 | [Unix and Vim Prep](unix-prep), [ID0 due](id-0-python) | [Slides],[Unix Scavenger Hunt](unix-scavenger-hunt)  | |
 | F 1/15 | [Intro Databases Prep](intro-database-prep)  | [Slides], [Starting with Databases](database-lab)  |[ID1: Database](project-1-ind) |
 | **Week 3** | **Core Functionality** | | |

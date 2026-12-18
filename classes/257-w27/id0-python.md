@@ -20,7 +20,7 @@ This deliverable is due Wednesday January 13th at 10pm on the ID0 repository.
 As with all deliverables, there is a 1 hour grace period after the due date and you will be able to further revise based on feedback.
 
 ## Setup
-To get the starter code for this assignment, you should go to our [git organization repositories](https://github.com/orgs/257-W27/repositories), find yours (which is hopefully the only one that you see), click on the green `< > Code` button, copy the HTTPS URL provided, open VSCodium's Terminal on your machine, and type `git clone URL` where URL is the URL you just copied. Reach out for help if you get stuck! We'll be learning more about Git on Monday in class.
+To get the starter code for this assignment, clone down your ID0 repository from our [git organization](https://github.com/orgs/257-W27/repositories).
 
 ## Your Task
 
@@ -45,7 +45,7 @@ The advanced requirements for the deliverable are:
 Yes, that last requirement means that even if you are a Python master and produce a perfect solution in the first round, you need to find some kind of small revision to make to improve your solutions. That could be improvement to a variable name or formatting of your docstring, etc, but there is always something to improve.
 
 ## Submission
-You submit this deliverable by executing the following commands in your Terminal when you are in your ID0 repository (we'll talk about what these actually do on Monday of Week 2):
+You submit this deliverable to your git repository:
 ```
 git add classes_firstround.py classes_revised.py functions_firstround.py functions_revised.py 
 git commit -m "finished the assignment"
