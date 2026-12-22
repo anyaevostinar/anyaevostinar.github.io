@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Getting Started Lab 
-permalink: /classes/111-w26/getting-started
+permalink: /classes/111-w27/getting-started
 ---
 
 This is a lab assignment, so it isn't required to complete.
@@ -12,10 +12,10 @@ This is a reminder of what we did on Monday and what you should do every lab.
 ([This link has screenshots](https://stolafcarleton.teamdynamix.com/TDClient/3356/Portal/KB/ArticleDet?ID=152558) to accompany these instructions if you want them.)
 1. Mount the COURSES drive by double clicking the courses Desktop icon (if you didn't use the checkbox when you logged in)
 2. Create a new folder in your STUWORK folder called `Lab1`
-3. Open VSCode
-4. Click and drag you `Lab1` folder to the VSCode window to open it
+3. Open VSCodium
+4. Click and drag you `Lab1` folder to the VSCodium window to open it
 5. Create a new file named `hello.py`
-6. Drag up from the bottom of the VSCode screen to open a `Terminal`
+6. Drag up from the bottom of the VSCodium screen to open a `Terminal`
 
 ## Exercise 1
 You'll now test out using Gradescope.
@@ -41,7 +41,7 @@ We'll be doing a lot with getting input from the Terminal in these first few wee
     print(new_name)
     ```
 3. Run your program by typing `python3 hello_input.py` in the Terminal.
-4. Change your program so that it does the following when run:
+4. Change your program so that it does the following when run (remember string concatenation!):
 ```
 python3 hello_input.py
 What is your name? Anya
@@ -49,18 +49,12 @@ Hello, Anya!
 ```
 5. Upload both of your files to the Gradescope In Class Assignment to check if all the test cases are now passing.
 
-6. Try adding some extra parentheses to `hello_input.py` and see what the Style checker thinks:
-
-```python
-new_name = (input("What is your name?"))
-```
-
 Let me know that you've submitted your Gradescope assignment. I'll aim to give you 'feedback' right away so you can see what that looks like as well.
 
 ## Exercise 3
 Create another file `experiments.py` for the next two exercises.
 
-For this exercise, predict the output, write it on your worksheet, and then type each of the following commands in VS Code. If anything happens that you don’t expect, ask about it! :)
+For this exercise, predict the output, write it on your worksheet, and then type each of the following commands in VS Codium. If anything happens that you don’t expect, ask about it! :)
 
 ### 3a: Operators on numbers
 ```python
@@ -171,7 +165,7 @@ The following program computes the volume of a sphere given its radius.
 Fill in the table on the worksheet to keep track of the values of variables over time. You can assume the user types in `10`, and it’s sufficient to write fractions rather than real numbers, so you could write `4/3` instead of `1.3333333333333333` below, and `4/3 * pi` instead of `4.1866666666666665`.
 
 ## Submission
-Submit the Python files that you created and completed for the previous exercises for an extra engagement credit.
+Submit the Python files that you created and completed for the previous exercises for an extra engagement credit on Moodle.
 
 ## Extra
 If you'd like more practice, here is a problem to solve.
