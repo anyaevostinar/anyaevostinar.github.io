@@ -20,7 +20,7 @@ This is a reminder of what we did on Monday and what you should do every lab.
 ## Exercise 1
 You'll now test out using Gradescope.
 
-1.	Navigate to Moodle, today’s class section and click on the “In Class Assignment” Gradescope link
+1.	Navigate to Moodle, today’s class section and click on the “Getting Started Lab Gradescope" link
 2.	Upload `hello.py` to Gradescope (yes, even though it’s empty)
 3.	Notice what the autograder does when your code doesn’t work correctly
 4.	In `hello.py` type: `print(“hello world!”)`
