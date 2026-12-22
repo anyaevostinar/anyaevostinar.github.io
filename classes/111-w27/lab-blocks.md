@@ -13,11 +13,11 @@ Predict the output from the following code fragments (and then check your predic
 Write your answers on the worksheet.
 
 a.
-<iframe width="800" height="500" frameborder="0" src="https://pythontutor.com/iframe-embed.html#code=for%20i%20in%20range%285%29%3A%0A%20%20%20%20print%28i,%20i%20%25%202%29&codeDivHeight=400&codeDivWidth=350&curInstr=0&origin=opt-frontend.js&py=311&textReferences=true"> </iframe>
+<iframe width="800" height="300" frameborder="0" src="https://pythontutor.com/iframe-embed.html#code=for%20i%20in%20range%285%29%3A%0A%20%20%20%20print%28i,%20i%20%25%202%29&codeDivHeight=400&codeDivWidth=350&curInstr=0&origin=opt-frontend.js&py=311&textReferences=true"> </iframe>
 
 
 b. 
-<iframe width="800" height="500" frameborder="0" src="https://pythontutor.com/iframe-embed.html#code=for%20i%20in%20range%283%29%3A%0A%20%20%20%20print%28%22Hello%22,%20end%3D%22%20%22%29&codeDivHeight=400&codeDivWidth=350&curInstr=0&origin=opt-frontend.js&py=311&textReferences=true"> </iframe>
+<iframe width="800" height="300" frameborder="0" src="https://pythontutor.com/iframe-embed.html#code=for%20i%20in%20range%283%29%3A%0A%20%20%20%20print%28%22Hello%22,%20end%3D%22%20%22%29&codeDivHeight=400&codeDivWidth=350&curInstr=0&origin=opt-frontend.js&py=311&textReferences=true"> </iframe>
 
 
 ### 1b: Bounds testing range
