@@ -207,6 +207,8 @@ Whether you are using VSCode or not, those funky "<<<<<<<<< HEAD" ">>>>>>>>>>>>>
 
 7. Now you just need to save, add, commit, and push and everything will be fixed.
 
+8. Git has a fun command to see the directed acyclic graph of commits, try it out with `git log --all --graph --decorate`.
+
 ## Done!
 Make sure all of your lab files are committed and pushed to your GitHub repository.
 
