@@ -17,7 +17,7 @@ Preparation should be completed **before** the class day that they are listed. C
 | **Week 1** | **Algorithmic Thinking** |  | |
 | 1/4 | [Start of Class Prep](intro-prep) | [Slides](https://docs.google.com/presentation/d/1b-MwXW8Gzgi98oZtgWDnPdX_NyOy1faqN9miuLuD-jo/edit?usp=sharing), [Intro to the class](lab-intro) |  |
 | 1/6 | [Intro Python Prep](python-prep) | [Slides](https://docs.google.com/presentation/d/1DDcIrJsvdJgj1ECuUdIKOTxvzK2hPJLIKqqrnc60mRs/edit?usp=sharing),  [Starting with Python](getting-started)  | [HW1: Intro](hw1)	 |
-| 1/8 | [Building Blocks Prep](build-blocks-prep) |  [Slides], [Building Blocks Lab](building-blocks) | | 
+| 1/8 | [Building Blocks Prep](build-blocks-prep) |  [Slides](https://docs.google.com/presentation/d/1PUa5vkljbeabgLaTkaquTufx2Ep-SHEBqBHug2foFG8/edit?usp=sharing), [Building Blocks Lab](building-blocks) | | 
 | **Week 2** | **Building Blocks Part 1** |  | |
 | 1/11 | [Graphics Prep](graphics-prep)	|  [Slides],  [Graphics Intro](graphics-intro)|	 |
 | 1/13 | [Functions Prep](functions-prep); HW1 | [Slides],  [Functions](functions-lab)	| [HW2: Drawing Shapes](hw2) |

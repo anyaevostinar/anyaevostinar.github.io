@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Building Blocks Lab 
-permalink: /classes/111-w26/building-blocks
+permalink: /classes/111-w27/building-blocks
 ---
 
 Make a folder for today's lab in COURSES ([here are the instructions from the previous lab](getting-started)).
@@ -11,19 +11,14 @@ Predict the output from the following code fragments (and then check your predic
 
 ### 1a: Regular loop sequences
 Write your answers on the worksheet.
-```python
-#a)  
-for i in [2, 4, 6, 8]:
-    print(i * i)
 
-#b)  
-for i in range(5):
-    print(i, i % 2)
+a.
+<iframe width="800" height="500" frameborder="0" src="https://pythontutor.com/iframe-embed.html#code=for%20i%20in%20range%285%29%3A%0A%20%20%20%20print%28i,%20i%20%25%202%29&codeDivHeight=400&codeDivWidth=350&curInstr=0&origin=opt-frontend.js&py=311&textReferences=true"> </iframe>
 
-#c)  
-for i in range(3):
-    print("Hello", end=" ")
-```
+
+b. 
+<iframe width="800" height="500" frameborder="0" src="https://pythontutor.com/iframe-embed.html#code=for%20i%20in%20range%283%29%3A%0A%20%20%20%20print%28%22Hello%22,%20end%3D%22%20%22%29&codeDivHeight=400&codeDivWidth=350&curInstr=0&origin=opt-frontend.js&py=311&textReferences=true"> </iframe>
+
 
 ### 1b: Bounds testing range
 These are trickier to write out answers for, so just talk with your partner.
