@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Building Blocks Preparation
-permalink: /classes/111-w26/build-blocks-prep
+permalink: /classes/111-w27/build-blocks-prep
 ---
 <script type="module" src="https://pyscript.net/releases/2025.11.2/core.js"></script>
 

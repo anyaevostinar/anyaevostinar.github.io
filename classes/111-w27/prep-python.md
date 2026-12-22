@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Intro to Python Preparation
-permalink: /classes/111-w26/python-prep
+permalink: /classes/111-w27/python-prep
 ---
 <script type="module" src="https://pyscript.net/releases/2025.11.2/core.js"></script>
 
@@ -23,7 +23,7 @@ Before class, you should be able to:
 ## Advanced Learning Objectives
 
 After class, you should be able to:
-* Create and run a program using VSCode
+* Create and run a program using VSCodium
 * Submit programs to Gradescope
 * Edit programs based on Gradescope feedback
 * Use pair programming to write a program
@@ -53,7 +53,6 @@ Submit answers to the following on Moodle.
   radius = 5
   #how to compute and print the area?
 </script>
-
 
 
 * You should also try to join the class' Gradescope so that you are ready for the in-class lab
