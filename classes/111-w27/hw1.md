@@ -21,7 +21,7 @@ You should list any student or course staff with whom you discussed the assignme
 
 _If you work alone, you should say so instead._
 
-Note: Remember, you should not be using search engines or generative AI when completing your assignments (this includes the Copilot extension in VS Code!). You can, however, search within the official Python documentation: https://docs.python.org/3/ as well as the [assigned readings](schedule). Anya and the lab assistants are very happy to help you, rely on humans instead of AI!
+Note: Remember, you should not be using search engines or generative AI when completing your assignments (this includes the Copilot extension in VS Code!). You can, however, search within the official Python documentation: [https://docs.python.org/3/](https://docs.python.org/3/]) as well as the [assigned readings](schedule). Anya and the lab assistants are very happy to help you, rely on humans instead of AI!
 
 
 ## Goals
