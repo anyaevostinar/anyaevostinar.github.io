@@ -51,7 +51,7 @@ I recommend that you complete this assignment in Olin 310.
 * Open your `HW1` folder in VSCodium
 * Create two files `intro.py`, and `mornings.py`.
 
-If you really want to use your personal machine, there are instructions for installing VSCodium and Python available: [Windows](https://stolafcarleton.teamdynamix.com/TDClient/3356/Portal/KB/Article/172065/2026-27-CS-111-Setup-Python-for-Personal-Computers-running-Windows-11). (Mac guide still in progress, reach out to Anya if you want to do this) You can also [remotely connect to COURSES](https://stolafcarleton.teamdynamix.com/TDClient/2092/Carleton/KB/ArticleDet?ID=148546). If you run into trouble with these setups, you can ask me or Mike Tie for help, but I do really recommend just working in Olin 310.
+If you really want to use your personal machine, there are instructions for installing VSCodium and Python available: [Windows](https://stolafcarleton.teamdynamix.com/TDClient/3356/Portal/KB/Article/172065/2026-27-CS-111-Setup-Python-for-Personal-Computers-running-Windows-11) and [Mac](https://stolafcarleton.teamdynamix.com/TDClient/3356/Portal/KB/Article/172067/2026-27-CS111-Setup-Python-for-Personal-Computers-Running-macOS). You can also [remotely connect to COURSES](https://stolafcarleton.teamdynamix.com/TDClient/2092/Carleton/KB/ArticleDet?ID=148546). If you run into trouble with these setups, you can ask me or Mike Tie for help, but I do really recommend just working in Olin 310.
 
 ## Parts of this assignment:
 * [Part 1: Hello, user!](#part-1-hello-user)
