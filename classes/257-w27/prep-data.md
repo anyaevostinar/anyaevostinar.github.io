@@ -27,9 +27,10 @@ To achieve the basic learning objectives, you should read the following:
 * The sheets and associated resources that I shared with your team
 * The [Team Proposal assignment](project-proposal)
 * The Wikipedia article on [User Story](https://en.wikipedia.org/wiki/User_story) up through "Limitations"
+* [Good Code, Bad Code Ch. 1](https://learning.oreilly.com/library/view/good-code-bad/9781617298936/OEBPS/Text/Ch-01.htm) - note that it's a bit long and you definitely don't need to read paragraph carefully if you get the general idea of the section. I'd rather you skim/read quickly and get the high-level idea of each subsection that stop early (section 1.4 is especially important!)
 
 ## Checks
 Submit answers to the following on Moodle:
 * Which aspects of your assigned datasets most interest you?
 * Give an example user story from your experience as a user of a website (be specific)
-* Think back to your previous group project experiences. What is an example that you'd like to learn from (either positive or negative) and how could your group use that example to be successful this term?
+* There are a lot of ways that LLM-generated code can relate to the ideas in Ch 1 of Good Code, Bad Code. Write a few sentences on one or two ways that you can see LLM-generated code lead to lower quality code by Long's definition.
