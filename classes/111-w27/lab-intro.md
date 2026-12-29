@@ -10,7 +10,7 @@ However, the concepts and practice will help you on both the homework and exams 
 ## Exercise 0
 This is what you already did hopefully, just a reminder.
 
-([This link has screenshots](https://stolafcarleton.teamdynamix.com/TDClient/3356/Portal/KB/ArticleDet?ID=152558) to accompany these instructions if you want them.)
+([This link has screenshots](https://stolafcarleton.teamdynamix.com/TDClient/3356/Portal/KB/Article/172505/2026-27-Workflow-in-Olin308-and-Olin310-Labs) to accompany these instructions if you want them.)
 1. Mount the COURSES drive by double clicking the courses Desktop icon (if you didn't use the checkbox when you logged in)
 2. Create a new folder in your STUWORK folder called `Lab0`
 3. Open VSCodium
