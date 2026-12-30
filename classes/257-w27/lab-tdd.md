@@ -156,7 +156,7 @@ d. The production code is way at the bottom of the page, past the filler whitesp
 
 ## Step 6: Push to GitHub
 
-You should now (if you hadn't already) push your code to the remote repository. I have it set up to automatically run your tests, check style, and check coverage, just like it will for the deliverables. Make sure that you understand the results that you are getting and check out the [GitHub Tests](/classes/257-s25/test-guide) and [PR](/classes/257-s25/pr-guide) guides.
+You should now (if you hadn't already) push your code (and just your code!) to the remote repository. I have it set up to automatically run your tests, check style, and check coverage, just like it will for the deliverables. Make sure that you understand the results that you are getting and check out the [GitHub Tests](/classes/257-s25/test-guide) and [PR](/classes/257-s25/pr-guide) guides.
 
 ## Production Code
 Here is `get_row_by_title`:
