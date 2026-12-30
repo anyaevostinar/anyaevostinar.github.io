@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Test-Driven Development Prep
-permalink: /classes/257-w26/tdd-prep
+permalink: /classes/257-w27/tdd-prep
 ---
 
 ## Overview
@@ -9,29 +9,23 @@ Writing tests for your code is a vital part of any well-design software project,
 
 ## Basic Learning Objectives
 Before class, you should be able to:
-* Explain the basic philosophy behind test-driven development
 * Define the terms 'unit test' and 'integration test'
-* Explain the basic workflow 'red-green-refactor' in Python using `unittest`
+* Exlain how test doubles can be used
+* Use `unittest` to write basic tests in Python
 
 ## Advanced Learning Objectives
 After class, you should be able to:
-* Argue about the pros and cons of writing unit tests as a mechanism for developing and testing functions
-* Use `unittest` to write tests in Python
+* Use the idea of coverage to measure a test suite
 * Identify edge cases for a basic project
+* Use basic patching in `unittest`
 
 ## Readings
 To achieve the basic learning objectives, read the following:
 * [A simple introduction to Test Driven Development with Python](https://www.freecodecamp.org/news/learning-to-test-with-python-997ace2d8abe/) - we'll be using `unittest` so this is great for both the concepts of TDD and the syntax you'll be using
-* [The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html#TheImportanceOftestAutomation) - read through "The Test Pyramid", not the whole thing! Further sections on Unit and Integration tests are great if you are interested
-* [Professionalism and Test-Driven Development](https://www.computer.org/csdl/magazine/so/2007/03/s3032/13rRUyYBleZ) by Robert C. Martin
-* Optional: Clean Code Ch 9 goes into more detail
-
-There is some interesting controversy about TDD (and I definitely don't always follow it), so if you are curious, here are some more things to read to get deeper into what various industry people are saying:
-* [Canon TDD by Kent Beck](https://tidyfirst.substack.com/p/canon-tdd) - the "reviver" or "codifier" of TDD, who is apparently salty at people criticizing it without understanding it
-* [Is TDD Dead?](https://martinfowler.com/articles/is-tdd-dead/) - a collection of conversations between several "big names" in the industry going over the disagreements
+* [Long Ch. 10](https://learning.oreilly.com/library/view/good-code-bad/9781617298936/OEBPS/Text/Ch-10.htm) - as you noticed previously, Long is a bit, well, long (ha), so feel free to skim some of the examples/subsections that expand on a point if the point is clear to you, but do make sure to get to the end since the opinions and philosophies are useful to think about!
 
 ## Checks
 Submit answers to the following through Moodle:
-* What are the steps to test-driven development?
-* What is the basic structure of a test using `unittest`?
-* How do you run your tests using `unittest`?
+* Give definitions for mocks, stubs, and fakes as well as a pro and con of each.
+* Using Python's `unittest`, write at least three unit tests for a hypothetical function `reverse_word` to practice TDD. Remember, you know exactly what a reverse word function should do, so you can definitely write tests for it even though you don't have the function itself (hint: if I give it "hello", it should return "olleh"). Your tests should be in a class that inherits from `unittest.TestCase` and be named reasonably, as detailed in the Long reading.
+* Finally, write a `reverse_word` function to verify your tests work (you should definitely start it off doing nothing and make sure your tests fail first!).
